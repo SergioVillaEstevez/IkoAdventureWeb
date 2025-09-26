@@ -1,0 +1,87 @@
+.nav_general{
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(88, 83, 92);
+  padding: 10px;
+  
+
+}
+
+.titulo{
+  
+}
+
+/* panta grande abierta */
+.menu.cerrado {
+  
+  list-style: none;
+  display: flex;
+  justify-content: end;
+  padding: 20px;
+  gap:30px;
+  color: white;
+  font-size: 40px;
+
+
+}
+
+/* pantalla pequeña */
+
+.menuOpen{
+  list-style: none;
+  display: flex;
+  justify-content: end;   
+  padding: 20px;                           /* coloca los elementos en columna */
+  gap: 50px;                 /* espacio entre enlaces */
+                             /* centra los links horizontalmente */
+}
+.hambuguesa{
+
+  display: none;
+ 
+}
+
+
+
+
+@media (max-width: 768px) {
+nav ul {
+  list-style: none;
+  display: none;
+  justify-content: center;   
+
+  align-items: center;       /* centra los links horizontalmente */
+}
+
+  nav li a {
+    padding: 0.5rem 1rem; /* reduce el padding para caber */
+    font-size: 1rem;
+    justify-content: center;   /* reduce tamaño de fuente */
+  }
+
+  nav ul {
+    gap: 10px; /* menos separación entre enlaces */
+  }
+
+
+  .menu.cerrado {
+  display: none;
+}
+
+/* Menú abierto */
+.menu.abierto {
+  display: block;
+  border: solid red;
+  flex-direction: column;
+}
+
+
+.hambuguesa{
+
+  display: flex;
+ 
+}
+
+
+  
+}

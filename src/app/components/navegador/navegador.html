@@ -1,0 +1,22 @@
+
+<header>
+        <nav class="nav_general">
+
+            <h1 class="titulo">Iko adventure</h1>
+
+            <button (click)="activarMenu()" class="hambuguesa"> ☰ </button>
+           
+            <ul [ngClass]="menuOpen ?' menu abierto ': 'menu cerrado'">
+
+                    <li routerLink="/">Inicio</li>
+                    <li routerLink="/sobremi">Sobre mi</li>
+                    <li routerLink="/contacto">Contacto</li>
+                
+           
+            </ul>
+        </nav>
+
+
+
+</header>
+<router-outlet></router-outlet>
