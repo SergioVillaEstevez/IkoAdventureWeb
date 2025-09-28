@@ -1,0 +1,74 @@
+.section-inicio{
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 10px;
+
+
+
+}
+.article-img{
+
+    display: flex;
+    justify-content: centers;
+    margin-top: 10px;
+  
+;
+}
+
+.img-iko{
+      border: solid transparent;
+    box-shadow:0px 0px 10px black;
+
+}
+
+.article-descripcion{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+.introduccion {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* separa los elementos verticalmente */
+  padding: 30px;
+  text-align: center; /* centra el texto si quieres */
+  color: #fff; /* ejemplo, si el fondo es oscuro */
+  max-width: 800px; /* limita el ancho del texto */
+  margin: 0 auto; /* centra el bloque en pantalla */
+}
+.introduccion {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  color: #f3f3f3;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  text-align: left;
+}
+
+.features h3 {
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.features p {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+
+
+

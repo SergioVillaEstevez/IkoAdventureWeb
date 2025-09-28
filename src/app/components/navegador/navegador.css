@@ -1,15 +1,35 @@
+.section-nav{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  border-bottom:transparent;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.434);
+
+
+}
+.titulo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+
+
 .nav_general{
   display: flex;
-  justify-content: space-between;
-  background-color: rgb(88, 83, 92);
-  padding: 10px;
+  justify-content: end;
   
+  padding: 10px;
+
 
 }
 
 .titulo{
+  font-size: 2rem;
+  color: white;
+
   
 }
+
+
 
 /* panta grande abierta */
 .menu.cerrado {
@@ -17,10 +37,14 @@
   list-style: none;
   display: flex;
   justify-content: end;
-  padding: 20px;
+  margin-top: 5px;
+  
   gap:30px;
-  color: white;
-  font-size: 40px;
+  color: rgb(173, 144, 173);
+  font-size: 1.5rem;
+  border-radius: 3rem;
+  cursor: pointer ;
+  
 
 
 }
@@ -43,9 +67,9 @@
 
 
 
-
-@media (max-width: 768px) {
+@media (max-width: 908px) {
 nav ul {
+
   list-style: none;
   display: none;
   justify-content: center;   
@@ -79,6 +103,12 @@ nav ul {
 .hambuguesa{
 
   display: flex;
+  border: none; 
+  background: none;
+  font-size: 3rem;
+  margin-top: 60px;
+  margin-right: 10px;
+  padding: 20px 10px 0px 10px;
  
 }
 
